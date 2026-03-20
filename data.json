@@ -1,0 +1,16 @@
+{
+  "daily_targets": {
+    "calories": 2500,
+    "water_oz": 120,
+    "protein_g": 150,
+    "carbs_g": 300,
+    "fat_g": 80
+  },
+  "game_day_adjustments": {
+    "calories": 3000,
+    "water_oz": 160,
+    "protein_g": 175,
+    "carbs_g": 400,
+    "fat_g": 90
+  }
+}
